@@ -1,0 +1,70 @@
+body {
+  font-family: system-ui, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(180deg, #e0f7ff, #f3f7ff);
+}
+
+.card {
+  width: 340px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 30, 50, 0.12);
+  padding: 20px;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-find {
+  background: #1e90ff;
+  color: white;
+}
+
+.btn-loc {
+  background: #e6f0ff;
+  color: #1e90ff;
+}
+
+.result {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.temp {
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+.meta {
+  color: #555;
+  font-size: 14px;
+}
+
+.small {
+  font-size: 13px;
+  color: #666;
+  margin-top: 6px;
+}
